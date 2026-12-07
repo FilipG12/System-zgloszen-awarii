@@ -27,5 +27,5 @@ Aplikacja umożliwia użytkownikom sprzętu szkolnego (uczniom, nauczycielom, pr
 - database – baza danych
 - docs – dokumentacja i diagramy
 
-5. Status projektu
-Etap 1 – analiza i projektowanie.
+5. Status projektu:
+- Etap 1 – analiza i projektowanie.
