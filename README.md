@@ -3,7 +3,7 @@
 System zgłoszeń awarii sprzętu komputerowego i problemów technicznych.
 
 1. Opis projektu:
-Aplikacja umożliwia użytkownikom sprzętu szkolnego (uczniom, nauczycielom, pracownikom szkoły) na zgłaszanie usterek technicznych, itp., a technikom ich przyjmowanie, edytowanie statusów i podgląd.
+Aplikacja umożliwia użytkownikom sprzętu szkolnego (uczniom, nauczycielom, pracownikom szkoły) na zgłaszanie usterek technicznych itp., a technikom na ich przyjmowaniu, edytowaniu statusów i podglądaniu.
 
 2. Funkcjonalności:
 - Logowanie użytkowników
