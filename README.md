@@ -1,1 +1,1 @@
-# System-zg-osze-awarii
+# System zgłoszeń awarii
